@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Boy 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background-stars">✦　✧　★　✦　✧</div>
+
+<main id="birthday-app">
+
+    <!-- PAGE 1: BIRTHDAY COVER -->
+    <section class="page active" id="page1">
+
+        <div class="cover-layout">
+
+            <div class="cover-photo">
+                <span class="sticker star-one">★</span>
+
+                <div class="polaroid">
+
+                    <div class="photo-placeholder">
+                        <img src="images/birthday boy.jpg.jpeg"
+                             alt="Birthday Boy">
+                    </div>
+
+                    <p>MY BOY 💙</p>
+                </div>
+
+                <span class="sticker camera">📷</span>
+            </div>
+
+            <div class="cover-text">
+
+                <span class="small-label">
+                    A SPECIAL DAY FOR SOMEONE SPECIAL
+                </span>
+
+                <h1>HAPPY<br><span>BIRTHDAY</span></h1>
+
+                <h2>MY BOY 💙</h2>
+
+                <p>
+                    Someone has prepared a little world
+                    of surprises just for you.
+                </p>
+
+                <button class="primary-btn"
+                    onclick="showPage('page2')">
+                    OPEN YOUR SURPRISE ✨
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PAGE 2: SURPRISE NOTES -->
+    <section class="page" id="page2">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                A LITTLE SOMETHING FOR YOU
+            </span>
+
+            <h1>You Have A Surprise! 💌</h1>
+
+            <p>Before you continue, read these little notes.</p>
+
+        </div>
+
+        <div class="notes-grid">
+
+            <article class="note note-one">
+                <span>💙</span>
+                <p>Some people make ordinary days feel a little more special.</p>
+            </article>
+
+            <article class="note note-two">
+                <span>⭐</span>
+                <p>I hope life always gives you reasons to smile.</p>
+            </article>
+
+            <article class="note note-three">
+                <span>☁️</span>
+                <p>You deserve all the beautiful things life has to offer.</p>
+            </article>
+
+            <article class="note note-four">
+                <span>🧸</span>
+                <p>Never stop being the wonderful person you are.</p>
+            </article>
+
+            <article class="note note-five">
+                <span>🎀</span>
+                <p>And remember, today is all about YOU!</p>
+            </article>
+
+        </div>
+
+        <button class="primary-btn"
+            onclick="showPage('page3')">
+            NEXT SURPRISE ➜
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 3: YES OR NO -->
+    <section class="page" id="page3">
+
+        <div class="question-card">
+
+            <span class="big-gift">🎁</span>
+
+            <span class="eyebrow">
+                WAIT... ONE QUESTION!
+            </span>
+
+            <h1>Do You Want A Gift?</h1>
+
+            <p>I have something special waiting for you.</p>
+
+            <div class="answer-buttons">
+
+                <button class="yes-btn"
+                    onclick="showPage('page4')">
+                    YES! 💙
+                </button>
+
+                <button class="no-btn" id="noBtn">
+                    NO 🙄
+                </button>
+
+            </div>
+
+            <div id="angry-message" class="angry-message">
+
+                <div class="angry-face">😤</div>
+
+                <h2>EXCUSE ME?!</h2>
+
+                <p>
+                    That is not an option!
+                    Go back and click YES! 😂💙
+                </p>
+
+                <button class="primary-btn"
+                    onclick="showPage('page3')">
+                    Okay, try again!
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 4: THREE GIFTS -->
+    <section class="page" id="page4">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">YOU SAID YES! 🎉</span>
+
+            <h1>Three Little Gifts For You</h1>
+
+            <p>Choose a gift and discover what's inside.</p>
+
+        </div>
+
+        <div class="gift-grid">
+
+            <button class="gift-card" onclick="openGift(0)">
+
+                <span class="gift-icon">🎁</span>
+
+                <h2>Gift No. 1</h2>
+
+                <p>A little something from the heart</p>
+
+                <span class="gift-open">OPEN GIFT ✨</span>
+
+            </button>
+
+
+            <button class="gift-card" onclick="openGift(1)">
+
+                <span class="gift-icon">🎀</span>
+
+                <h2>Gift No. 2</h2>
+
+                <p>A little fun for your special day</p>
+
+                <span class="gift-open">OPEN GIFT ✨</span>
+
+            </button>
+
+
+            <button class="gift-card" onclick="openGift(2)">
+
+                <span class="gift-icon">💝</span>
+
+                <h2>Gift No. 3</h2>
+
+                <p>A special wish just for you</p>
+
+                <span class="gift-open">OPEN GIFT ✨</span>
+
+            </button>
+
+        </div>
+
+        <button class="secondary-btn"
+            onclick="showPage('page5')">
+            CONTINUE TO YOUR SURPRISE ➜
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 5: GIFT DETAILS -->
+    <section class="page" id="page5">
+
+        <div class="gift-detail-card">
+
+            <span id="detail-icon" class="detail-icon">
+                🎁
+            </span>
+
+            <span class="eyebrow">
+                A LITTLE GIFT FROM ME
+            </span>
+
+            <h1 id="detail-title">A Special Note</h1>
+
+            <p id="detail-message">
+                Your special message will appear here.
+            </p>
+
+            <div class="gift-selector">
+
+                <button onclick="openGift(0)">🎁 1</button>
+
+                <button onclick="openGift(1)">🎀 2</button>
+
+                <button onclick="openGift(2)">💝 3</button>
+
+            </div>
+
+            <button class="primary-btn"
+                onclick="showPage('page6')">
+                LET'S SEE OUR MEMORIES 📸
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 6: BEST MEMORIES -->
+    <section class="page" id="page6">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                LITTLE MOMENTS, BIG MEMORIES
+            </span>
+
+            <h1>Our Best Memories 📸</h1>
+
+            <p>
+                Six little moments that deserve
+                a special place forever.
+            </p>
+
+        </div>
+
+
+        <div class="memory-grid">
+
+            <!-- MEMORY 1 -->
+            <div class="memory-card">
+
+                <div class="memory-photo">
+                    <img src="images/one.jpeg"
+                         alt="Our Memory 1">
+                </div>
+
+                <p>Our First Memory 💙</p>
+
+            </div>
+
+
+            <!-- MEMORY 2 -->
+            <div class="memory-card">
+
+                <div class="memory-photo">
+                    <img src="images/two.jpeg"
+                         alt="Our Memory 2">
+                </div>
+
+                <p>A Beautiful Moment ⭐</p>
+
+            </div>
+
+
+            <!-- MEMORY 3 -->
+            <div class="memory-card">
+
+                <div class="memory-photo">
+                    <img src="images/three.jpeg"
+                         alt="Our Memory 3">
+                </div>
+
+                <p>One To Remember ☁️</p>
+
+            </div>
+
+
+            <!-- MEMORY 4 -->
+            <div class="memory-card">
+
+                <div class="memory-photo">
+                    <img src="images/four.jpeg"
+                         alt="Our Memory 4">
+                </div>
+
+                <p>My Favourite Picture 💙</p>
+
+            </div>
+
+
+            <!-- MEMORY 5 -->
+            <div class="memory-card">
+
+                <div class="memory-photo">
+                    <img src="images/five.jpeg"
+                         alt="Our Memory 5">
+                </div>
+
+                <p>Just Another Special Day 🎞️</p>
+
+            </div>
+
+
+            <!-- MEMORY 6 -->
+            <div class="memory-card">
+
+                <div class="memory-photo">
+                    <img src="images/six.jpeg"
+                         alt="Our Memory 6">
+                </div>
+
+                <p>A Moment To Keep Forever ✨</p>
+
+            </div>
+
+        </div>
+
+
+        <button class="primary-btn"
+            onclick="showPage('page7')">
+            ONE LAST THING 💙
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 7: FINAL BIRTHDAY WISH -->
+    <section class="page" id="page7">
+
+        <div class="final-card">
+
+            <div class="final-stars">
+                ✦ ★ ✧ ★ ✦
+            </div>
+
+            <span class="final-cake">🎂</span>
+
+            <span class="eyebrow">
+                AND BEFORE YOU GO...
+            </span>
+
+            <h1>
+                Once Again,<br>
+                <span>Happy Birthday!</span>
+            </h1>
+
+            <p class="final-dua">
+
+                May Allah bless you with endless happiness,
+                good health, success and peace.
+
+                May every new day bring beautiful opportunities
+                into your life.
+
+                May your dreams come true,
+                your heart always find peace and your smile
+                never fade.
+
+                May Allah protect you and guide
+                you towards everything that is good for you.
+
+                Ameen. 💙
+
+            </p>
+
+            <div class="final-love">
+                STAY BLESSED & KEEP SHINING ✨
+            </div>
+
+            <div class="final-stars">
+                💙　⭐　💙
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
